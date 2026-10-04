@@ -7,11 +7,11 @@
     "bytes": 1840512
   },
   "2026-04-13-love-is-the-only-prosperity": {
-    "src": "assets/audio/love-is-the-only-prosperity-243315f9a7.m4a",
-    "hash": "243315f9a7",
+    "src": "assets/audio/love-is-the-only-prosperity-4baa774d54.m4a",
+    "hash": "4baa774d54",
     "music_only": true,
-    "seconds": 198,
-    "bytes": 1625883
+    "seconds": 322,
+    "bytes": 2645703
   },
   "2026-04-14-silence-is-also-a-language": {
     "src": "assets/audio/silence-is-also-a-language-b15eb97371.m4a",
@@ -21,11 +21,11 @@
     "bytes": 1846888
   },
   "2026-04-27-goodness-will-kill-you": {
-    "src": "assets/audio/goodness-will-kill-you-b15eb97371.m4a",
-    "hash": "b15eb97371",
+    "src": "assets/audio/goodness-will-kill-you-243315f9a7.m4a",
+    "hash": "243315f9a7",
     "music_only": true,
-    "seconds": 224,
-    "bytes": 1846888
+    "seconds": 198,
+    "bytes": 1625883
   },
   "2026-05-14-the-purpose-of-life-is-people-letting-them-go-is-the-goal": {
     "src": "assets/audio/the-purpose-of-life-is-people-letting-them-go-is-the-goal-6131b962a4.m4a",

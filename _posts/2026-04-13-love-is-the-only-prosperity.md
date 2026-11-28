@@ -44,13 +44,13 @@ A few weeks later, I messaged her. Usually, I forget names and numbers remain in
 
 As the days progressed, I realized all I really wanted was to tease her, talk to her, laugh with her, and just see the best version of her.
 
-Life, unfortunately, had its own plans. She walked away. I wanted to stop her, but I also knew that some things are beyond our control. I wanted to hear her voice every day—every time I woke up, and every time I went to sleep. When I close my eyes, I see her. When I open them, I wanted to see her.
+Life, unfortunately, had its own plans. She walked away. I wanted to stop her, but I also knew that some things are beyond our control. I wanted to hear her voice every day.
 
 I never got to say these things to her. The situation was complicated. I didn't know what she wanted, and I didn't want to force the weight of my expectations onto her. But every day that went by, I just wanted to see her do well, irrespective of whether I was there or not. That is the only thing that remained from the beginning.
 
-I finally said goodbye. But I didn't really want to say it. I feared she'll love somebody else. There's no way to control the way the heart feels.
+I finally said goodbye.
 
-But there is a quiet, unconditional geometry to the heart—it wants the person you care for to find love, even if it isn't yours. So they can be loved the way you always wanted to love them—even if you believed no one could have cared for them more than you. Seeing them loved is its own way of seeing them prosper.
+But there is a quiet, unconditional geometry to the heart—it wants the person you care for to find love, even if it isn't yours. So they can be loved the way you always wanted to love them. Seeing them loved is its own way of seeing them prosper.
 
 Knowing her was an interesting experience. Some time later, I learnt that I had understood her a little differently from who she was. The mistake was mine, because I saw her partly as she was and partly as I hoped she would be. I still wish only the best for her.
 

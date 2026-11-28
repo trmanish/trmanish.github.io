@@ -52,6 +52,10 @@ I finally said goodbye. But I didn't really want to say it. I feared she'll love
 
 But there is a quiet, unconditional geometry to the heart—it wants the person you care for to find love, even if it isn't yours. So they can be loved the way you always wanted to love them—even if you believed no one could have cared for them more than you. Seeing them loved is its own way of seeing them prosper.
 
+When I look back, it was an interesting experience. With time, I learnt that I had understood her a little differently from who she was. The mistake was mine, because I saw her partly as she was and partly as I hoped she would be. I still wish only the best for her.
+
+Some people come into your life and become beautiful experiences and memories, and some people come into your life and become a lesson. Both kinds of people end up important to you, and sometimes one person is both.
+
 You realize eventually that the only thing that matters is the desire to see someone do well. **A true desire to see them prosper.**
 
 *A care for the life around you that asks for nothing back.*

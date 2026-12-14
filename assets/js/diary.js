@@ -8,7 +8,7 @@
      opening needs is computed from dates: the newest post is the landing
      spread the feather reveals, the second newest is where the wind leaves
      the diary open, and nothing here ever names a post. The one aesthetic
-     exception: the wind pauses to hover on the Prosperity page if present. */
+     exception: the wind pauses to hover on The Point of It All page if present. */
   const posts = JSON.parse(dataNode.textContent);
   const spreads = posts.map((post) => ({ type: 'post', post }));
   /* The feather always lands on Things that Enrich Life; newer posts sit
@@ -18,7 +18,7 @@
   const loveIndex = pinned >= 0 ? pinned : spreads.length - 1;
   spreads[loveIndex].type = 'feature';
   const introIndex = Math.max(0, loveIndex - 1);
-  const hoverIndex = spreads.findIndex((spread) => spread.post.title.toLowerCase() === 'prosperity is seeing others prosper');
+  const hoverIndex = spreads.findIndex((spread) => spread.post.title.toLowerCase() === 'the point of it all');
 
   const stage = root.querySelector('[data-diary-stage]');
   const book = root.querySelector('[data-diary-book]');
